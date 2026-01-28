@@ -1,0 +1,11 @@
+{
+  "robot_arm": {
+    "sounds": [
+      {
+        "name": "f_tech_equipment:robot_arm",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+MixinConfigs: f_tech_equipment.mixins.json,f-tech-equipment.mixins.json
+

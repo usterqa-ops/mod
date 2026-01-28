@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AUA",
+    "GNG",
+    "AEA"
+  ],
+  "key": {
+    "U": {
+      "item": "f_tech_equipment:blank_upgrade"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:dragon_breath"
+    },
+    "E": {
+      "item": "minecraft:enchanted_golden_apple"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    }
+  },
+  "result": {
+    "item": "f_tech_equipment:locomotion_upgrade",
+    "count": 1
+  }
+}

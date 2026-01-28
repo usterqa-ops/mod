@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "f_tech_equipment:item/storage_upgrade_2"
+  }
+}

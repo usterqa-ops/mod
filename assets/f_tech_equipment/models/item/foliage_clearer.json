@@ -1,0 +1,106 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "f_tech_equipment:item/foliage_clearer",
+		"particle": "f_tech_equipment:item/foliage_clearer"
+	},
+	"elements": [
+		{
+			"from": [2, 2, 5],
+			"to": [4, 7, 10],
+			"faces": {
+				"north": {"uv": [0, 5, 1, 7.5], "texture": "#0"},
+				"east": {"uv": [0, 0, 2.5, 2.5], "texture": "#0"},
+				"south": {"uv": [1, 5, 2, 7.5], "texture": "#0"},
+				"west": {"uv": [0, 2.5, 2.5, 5], "texture": "#0"},
+				"up": {"uv": [7, 2.5, 6, 0], "texture": "#0"},
+				"down": {"uv": [3, 6, 2, 8.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [4, 3, 6],
+			"to": [11, 6, 9],
+			"faces": {
+				"north": {"uv": [2.5, 0, 6, 1.5], "texture": "#0"},
+				"east": {"uv": [6, 2.5, 7.5, 4], "texture": "#0"},
+				"south": {"uv": [2.5, 1.5, 6, 3], "texture": "#0"},
+				"west": {"uv": [3, 6, 4.5, 7.5], "texture": "#0"},
+				"up": {"uv": [6, 4.5, 2.5, 3], "texture": "#0"},
+				"down": {"uv": [6, 4.5, 2.5, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 7],
+			"to": [7, 3, 8],
+			"faces": {
+				"north": {"uv": [6, 4, 7, 5.5], "texture": "#0"},
+				"east": {"uv": [5.5, 6, 6, 7.5], "texture": "#0"},
+				"south": {"uv": [4.5, 6, 5.5, 7.5], "texture": "#0"},
+				"west": {"uv": [6, 5.5, 6.5, 7], "texture": "#0"},
+				"up": {"uv": [7.5, 6, 6.5, 5.5], "texture": "#0"},
+				"down": {"uv": [7.5, 6, 6.5, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 4, 9],
+			"to": [8, 5, 10],
+			"faces": {
+				"north": {"uv": [2, 8.5, 2.5, 9], "texture": "#0"},
+				"east": {"uv": [1, 8.5, 1.5, 9], "texture": "#0"},
+				"south": {"uv": [0, 8.5, 0.5, 9], "texture": "#0"},
+				"west": {"uv": [1.5, 8.5, 2, 9], "texture": "#0"},
+				"up": {"uv": [2.5, 8.5, 3, 9], "texture": "#0"},
+				"down": {"uv": [0.5, 8.5, 1, 9], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [1, 90, -106],
+			"translation": [1.25, -5.75, -5.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -93, 106],
+			"translation": [0.25, -5.5, -5.75]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -87, 0],
+			"translation": [0, 5, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 87, 0],
+			"translation": [0, 5, 0]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0]
+		},
+		"gui": {
+			"rotation": [0, 44, 7],
+			"translation": [2.25, 6.75, 0],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"head": {
+			"rotation": [0, -90, 0],
+			"translation": [-0.75, 20.25, 3],
+			"scale": [2, 2, 2]
+		},
+		"fixed": {
+			"rotation": [0, -12, 0],
+			"translation": [2.25, 6.5, -1],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"on_shelf": {
+			"translation": [2.25, 0, -2.75]
+		}
+	},
+	"groups": [
+		{
+			"name": "thingamabob",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

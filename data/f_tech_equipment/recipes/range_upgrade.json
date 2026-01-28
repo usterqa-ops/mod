@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GUG",
+    "RER",
+    "GRG"
+  ],
+  "key": {
+    "U": {
+      "item": "f_tech_equipment:blank_upgrade"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "f_tech_equipment:range_upgrade",
+    "count": 1
+  }
+}

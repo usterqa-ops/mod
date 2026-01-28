@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SUS",
+    "HEH",
+    "SHS"
+  ],
+  "key": {
+    "U": {
+      "item": "f_tech_equipment:blank_upgrade"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "f_tech_equipment:item_pickup_upgrade",
+    "count": 1
+  }
+}

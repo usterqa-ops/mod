@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IUI",
+    "CEC",
+    "ICI"
+  ],
+  "key": {
+    "U": {
+      "item": "f_tech_equipment:blank_upgrade"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "f_tech_equipment:storage_upgrade_1",
+    "count": 1
+  }
+}

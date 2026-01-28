@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "uk.co.cablepost.ftech_equipment.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [],
+  "mixins": [
+    "EntityAccessor",
+    "PlayerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "f_tech_equipment-common-common-refmap.json"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DUD",
+    "SNS",
+    "DSD"
+  ],
+  "key": {
+    "U": {
+      "item": "f_tech_equipment:blank_upgrade"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "minecraft:shulker_shell"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "f_tech_equipment:storage_upgrade_3",
+    "count": 1
+  }
+}

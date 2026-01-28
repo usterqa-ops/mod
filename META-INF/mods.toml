@@ -1,0 +1,51 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "f_tech_equipment"
+version = "1.0-rc.10"
+displayName = "F-Tech: Equipment"
+authors = "BillBodkin"
+description = '''
+Adds robotic backpack with automated arms for mining, building, combat, and locomotion.
+
+Ported to Forge by b04!
+'''
+#logoFile = ""
+
+[[dependencies.f_tech_equipment]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.f_tech_equipment]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.f_tech_equipment]]
+modId = "architectury"
+mandatory = true
+versionRange = "[9.2.14,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.f_tech_equipment]]
+modId = "curios"
+mandatory = true
+versionRange = "[5.4.3+1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.f_tech_equipment]]
+modId = "f_tech_core"
+mandatory = true
+versionRange = "[2.0-rc.2,)"
+ordering = "NONE"
+side = "BOTH"

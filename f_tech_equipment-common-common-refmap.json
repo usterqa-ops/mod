@@ -1,0 +1,20 @@
+{
+  "mappings": {
+    "uk/co/cablepost/ftech_equipment/mixin/EntityAccessor": {
+      "position": "f_19825_:Lnet/minecraft/world/phys/Vec3;"
+    },
+    "uk/co/cablepost/ftech_equipment/mixin/PlayerAccessor": {
+      "attackStrengthTicker": "f_20922_:I"
+    }
+  },
+  "data": {
+    "searge": {
+      "uk/co/cablepost/ftech_equipment/mixin/EntityAccessor": {
+        "position": "f_19825_:Lnet/minecraft/world/phys/Vec3;"
+      },
+      "uk/co/cablepost/ftech_equipment/mixin/PlayerAccessor": {
+        "attackStrengthTicker": "f_20922_:I"
+      }
+    }
+  }
+}

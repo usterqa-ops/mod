@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "uk.co.cablepost.ftech_equipment.forge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+    "AbstractContainerScreenMixin",
+    "BlockEntityWithoutLevelRendererMixin",
+    "LevelRenderMixin"
+  ],
+  "mixins": [
+    "BlockItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "f_tech_equipment-forge-forge-refmap.json"
+}
